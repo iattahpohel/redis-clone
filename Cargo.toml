@@ -1,0 +1,18 @@
+[package]
+name = "redis-clone"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "redis_clone"
+path = "src/lib.rs"
+
+[[bin]]
+name = "redis-clone"
+path = "src/bin/redis-clone.rs"
+
+[dependencies]
+tokio = { version = "1.35", features = ["full"] }
+bytes = "1.5"
+anyhow = "1.0"
+
